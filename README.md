@@ -3,21 +3,14 @@
 `tree` meets `grep`. Search for files and directories by pattern and see the full tree structure above each match.
 
 ```
-$ treegrep coworker orchestrator
+$ treegrep controller auth
 .
-├── apps
-│   └── flux
-│       └── coworker
-│           └── src
-│               └── agent
-│                   └── orchestrator.ts
-└── infra
-    └── coder
-        └── templates
-            └── agents
-                └── coworker
-                    └── orchestrator
-                        └── main.tf
+├── internal
+│   └── auth
+│       └── controller.go
+└── pkg
+    └── middleware
+        └── auth_controller.go
 ```
 
 ## Install
@@ -47,17 +40,17 @@ treegrep [--expand] <pattern>... [directory]
 # find paths containing "migration"
 treegrep migration
 
-# find paths containing both "coworker" and "orchestrator"
-treegrep coworker orchestrator
+# find paths containing both "auth" and "controller"
+treegrep auth controller
 
 # search within a subdirectory
-treegrep Button packages/ui/src
+treegrep Button src/components
 
 # match against full relative paths
-treegrep components/Button packages/ui/src
+treegrep components/Button src
 
 # show everything inside matching directories
-treegrep --expand resolvers apps/flux/api/src
+treegrep --expand utils src
 ```
 
 ## Skipped directories
