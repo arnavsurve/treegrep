@@ -15,7 +15,13 @@ $ treegrep controller auth
 
 ## Install
 
+```bash
+curl -fsSL https://raw.githubusercontent.com/arnavsurve/treegrep/main/install.sh | bash
 ```
+
+Or with Go:
+
+```bash
 go install github.com/arnavsurve/treegrep@latest
 ```
 
