@@ -11,16 +11,16 @@ import (
 func main() {
 	args := parseArgs(os.Args[1:])
 	if len(args.patterns) == 0 {
-		fmt.Fprintf(os.Stderr, "Usage: treefind [--expand] <pattern>... [directory]\n")
+		fmt.Fprintf(os.Stderr, "Usage: treegrep [--expand] <pattern>... [directory]\n")
 		fmt.Fprintf(os.Stderr, "\nSearch for files/dirs and show the tree structure above matches.\n")
 		fmt.Fprintf(os.Stderr, "Multiple patterns are ANDed: every pattern must match somewhere in the path.\n")
 		fmt.Fprintf(os.Stderr, "Matching is case-insensitive against the full relative path.\n")
 		fmt.Fprintf(os.Stderr, "\nOptions:\n")
 		fmt.Fprintf(os.Stderr, "  --expand  Also show the full subtree below matching directories\n")
 		fmt.Fprintf(os.Stderr, "\nExamples:\n")
-		fmt.Fprintf(os.Stderr, "  treefind migration              # paths containing \"migration\"\n")
-		fmt.Fprintf(os.Stderr, "  treefind coworker orchestrator   # paths containing both words\n")
-		fmt.Fprintf(os.Stderr, "  treefind Button packages/ui      # search in a subdirectory\n")
+		fmt.Fprintf(os.Stderr, "  treegrep migration              # paths containing \"migration\"\n")
+		fmt.Fprintf(os.Stderr, "  treegrep coworker orchestrator   # paths containing both words\n")
+		fmt.Fprintf(os.Stderr, "  treegrep Button packages/ui      # search in a subdirectory\n")
 		os.Exit(1)
 	}
 
